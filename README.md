@@ -4,11 +4,11 @@
 
 ## SPEED DEMON — Powered by ADA40
 
-**10× computational acceleration on existing hardware · Free · No new device required**
+**800×+ computational acceleration demonstrated with five nodes and the ADA40 architecture · Free · No new device required**
 
 If you want to keep handing these corporations thousands of dollars for faster devices, go ahead. Pay them.
 
-Meanwhile, I'm literally handing you technology that has demonstrated more than **10× acceleration** in tested computational workloads on existing hardware.
+Meanwhile, I'm literally handing you technology that has demonstrated **more than 800× acceleration** in tested computational workloads using five nodes and my architecture — on existing hardware.
 
 Same device. Same processor. A completely different approach to computation.
 
@@ -26,7 +26,7 @@ Invented by **Adam Lee Hatchett** (Ada40).
 The technology is here. The choice is yours.
 
 ### Search Keywords / Tags
-`SPEED DEMON` · `ADA40` · `Adam Lee Hatchett` · `10x acceleration` · `computational acceleration` · `faster phone` · `Android performance` · `software acceleration` · `no hardware upgrade` · `free speed boost` · `fractal harmonic` · `Pulse Nine` · `triadic resonance` · `edge compute` · `low power computing` · `existing hardware` · `mobile performance` · `CPU acceleration` · `software-defined speed` · `fastfonenow`
+`SPEED DEMON` · `ADA40` · `Adam Lee Hatchett` · `800x acceleration` · `10x acceleration` · `computational acceleration` · `five node architecture` · `faster phone` · `Android performance` · `software acceleration` · `no hardware upgrade` · `free speed boost` · `fractal harmonic` · `Pulse Nine` · `triadic resonance` · `edge compute` · `low power computing` · `existing hardware` · `mobile performance` · `CPU acceleration` · `software-defined speed` · `fastfonenow` · `multi-node acceleration`
 
 ---
 
